@@ -140,7 +140,7 @@ elif page == "Model & data":
         ["weather-1.csv", "State/district weather snapshot (2025); historical/contextual only."],
         ["IOT-temp.csv", "Indoor/outdoor air temperature log; not soil moisture."],
         ["plant_vase*.CSV", "Plant moisture sensor logs; all supplied irrigation labels are False."],
-        ["csv", "Agricultural market prices; contextual reference, not model input."],
+        ["price.csv", "Agricultural market prices; contextual reference, not model input."],
     ], columns=["File", "Use"]), hide_index=True, use_container_width=True)
 
 else:
